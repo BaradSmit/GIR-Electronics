@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>GIR Electronics</title>
+
+    <link rel="icon" type="image/svg+xml"
+          href="/static/images/favicon.svg">
+
+    <link rel="stylesheet"
+          href="/static/css/style.css">
+</head>
+
+<body>
+
+    <div class="topline">
+        SMARTER CHOICES. BETTER LIVING.
+        <span>Welcome to GIR Electronics</span>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+
+        <a class="logo" href="#home">
+            GIR<span>electronics</span>
+        </a>
+
+        <form class="search" id="searchForm">
+            <input
+                id="searchInput"
+                type="search"
+                placeholder="Search mobiles, TVs, laptops and more..."
+            >
+            <button aria-label="Search">⌕</button>
+        </form>
+
+        <div class="header-actions">
+            <a href="#products">Explore</a>
+            <button class="cart-link" id="openBag">
+                Bag <b id="cartCount">0</b>
+            </button>
+        </div>
+
+    </header>
+
+    <aside class="side-nav" id="sideNav">
+
+        <a href="#home">
+            <span>⌂</span>
+            <small>Home</small>
+        </a>
+
+        <a href="#categories">
+            <span>▦</span>
+            <small>Categories</small>
+        </a>
+
+        <a href="#products">
+            <span>▣</span>
+            <small>Products</small>
+        </a>
+
+        <button id="sideBag">
+            <span>♧</span>
+            <small>My Bag</small>
+            <b id="sideBagCount">0</b>
+        </button>
+
+    </aside>
+
+    <main id="home">
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    WELCOME TO GIR ELECTRONICS
+                </p>
+
+                <h1 class="brand-hero">
+                    GIR<span>electronics</span>
+                </h1>
+
+                <p class="hero-sub">
+                    Discover smart technology for a better everyday.
+                </p>
+
+                <a class="hero-cta" href="#products">
+                    Explore offers <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+
+                <div class="spark s1">✳</div>
+                <div class="spark s2">✳</div>
+                <div class="spark s3">✦</div>
+
+                <div class="platform"></div>
+
+                <div class="device tv">
+                    <div class="tv-screen">
+                        GIR<br>
+                        <small>SMART LIFE</small>
+                    </div>
+                </div>
+
+                <div class="device fridge"></div>
+
+                <div class="device washer">
+                    <div class="washer-door"></div>
+                </div>
+
+                <div class="device laptop">GIR</div>
+                <div class="device phone"></div>
+                <div class="device speaker"></div>
+
+            </div>
+
+        </section>
+
+        <!-- CATEGORY SECTION -->
+
+        <section class="category-section" id="categories">
+
+            <div class="category-title">
+
+                <p class="eyebrow dark">
+                    SHOP YOUR FAVOURITES
+                </p>
+
+                <h2>Explore categories</h2>
+
+            </div>
+
+            <div class="category-wrap">
+
+                <button class="cat-arrow" id="catLeft">‹</button>
+
+                <div class="category-track" id="categoryTrack">
+
+                    <button class="category" data-category="All">
+                        <span class="cat-icon">✦</span>
+                        <small>All Products</small>
+                    </button>
+
+                    <button class="category" data-category="Mobiles">
+                        <span class="cat-icon">▯</span>
+                        <small>Mobiles</small>
+                    </button>
+
+                    <button class="category" data-category="Televisions">
+                        <span class="cat-icon">▱</span>
+                        <small>Televisions</small>
+                    </button>
+
+                    <button class="category" data-category="Laptops">
+                        <span class="cat-icon">▰</span>
+                        <small>Laptops</small>
+                    </button>
+
+                    <button class="category" data-category="Refrigerators">
+                        <span class="cat-icon">▥</span>
+                        <small>Refrigerators</small>
+                    </button>
+
+                    <button class="category" data-category="Washing Machines">
+                        <span class="cat-icon">◉</span>
+                        <small>Washing Machines</small>
+                    </button>
+
+                    <button class="category" data-category="Audio">
+                        <span class="cat-icon">♫</span>
+                        <small>Headphones</small>
+                    </button>
+
+                    <button class="category" data-category="Home Theatre">
+                        <span class="cat-icon">▣</span>
+                        <small>Home Theatre</small>
+                    </button>
+
+                    <button class="category" data-category="Speakers">
+                        <span class="cat-icon">◖</span>
+                        <small>Speakers</small>
+                    </button>
+
+                    <button class="category" data-category="Air Conditioners">
+                        <span class="cat-icon">❄</span>
+                        <small>Air Conditioners</small>
+                    </button>
+
+                    <button class="category" data-category="Kitchen Appliances">
+                        <span class="cat-icon">♨</span>
+                        <small>Kitchen</small>
+                    </button>
+
+                </div>
+
+                <button class="cat-arrow right" id="catRight">›</button>
+
+            </div>
+
+        </section>
+
+        <!-- BENEFITS SECTION -->
+
+        <section class="benefits">
+
+            <div>
+                <b>✦</b>
+                <span>
+                    <strong>Latest technology</strong>
+                    <small>Discover what's new</small>
+                </span>
+            </div>
+
+            <div>
+                <b>↗</b>
+                <span>
+                    <strong>Great value</strong>
+                    <small>Deals worth exploring</small>
+                </span>
+            </div>
+
+            <div>
+                <b>✓</b>
+                <span>
+                    <strong>Trusted choices</strong>
+                    <small>Shop with confidence</small>
+                </span>
+            </div>
+
+            <div>
+                <b>⌂</b>
+                <span>
+                    <strong>For every home</strong>
+                    <small>Tech for daily life</small>
+                </span>
+            </div>
+
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+
+        <section class="products-section" id="products">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow dark">
+                        HANDPICKED FOR YOU
+                    </p>
+
+                    <h2>Popular picks</h2>
+                </div>
+
+                <button id="showAll">
+                    View all products →
+                </button>
+
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                {% for product in products %}
+
+                <article
+                    class="product-card"
+                    data-category="{{ product.category }}"
+                    data-name="{{ product.name|lower }}"
+                >
+
+                    <span class="product-tag">
+                        {{ product.tag }}
+                    </span>
+
+                    <div class="product-visual">
+
+                        <img
+                            src="{{ product.image }}"
+                            data-fallback="{{ url_for('static', path=product.fallback) }}"
+                            alt="{{ product.name }}"
+                            loading="lazy"
+                            onerror="this.onerror=null;this.src=this.dataset.fallback;"
+                        >
+
+                    </div>
+
+                    <p class="product-category">
+                        {{ product.category }}
+                    </p>
+
+                    <h3>{{ product.name }}</h3>
+
+                    <div class="price-row">
+
+                        <strong>{{ product.price }}</strong>
+
+                        <del>{{ product.old_price }}</del>
+
+                    </div>
+
+                    <button
+                        class="add-btn"
+                        data-id="{{ product.id }}"
+                        data-name="{{ product.name }}"
+                        data-price="{{ product.price }}"
+                        data-image="{{ product.image }}"
+                    >
+                        Add to bag <span>＋</span>
+                    </button>
+
+                </article>
+
+                {% endfor %}
+
+            </div>
+
+            <p class="empty-state" id="emptyState" hidden>
+                No matching products found.
+            </p>
+
+        </section>
+
+        <!-- NEWSLETTER SECTION -->
+
+        <section class="newsletter">
+
+            <div>
+
+                <p class="eyebrow">
+                    STAY IN THE LOOP
+                </p>
+
+                <h2>Good tech. Great updates.</h2>
+
+                <p>
+                    Be the first to hear about new arrivals and special offers.
+                </p>
+
+            </div>
+
+            <form id="newsletterForm">
+
+                <input
+                    type="email"
+                    placeholder="Your email address"
+                    required
+                >
+
+                <button>Subscribe →</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <a class="logo footer-logo" href="#home">
+            GIR<span>electronics</span>
+        </a>
+
+        <p>Smart living starts here.</p>
+
+        <small>
+            © 2026 GIR Electronics. Demo storefront.
+        </small>
+
+    </footer>
+
+    <!-- SHOPPING BAG -->
+
+    <div class="bag-overlay" id="bagOverlay"></div>
+
+    <aside class="bag-drawer" id="bagDrawer" aria-hidden="true">
+
+        <div class="bag-head">
+
+            <div>
+
+                <p class="eyebrow dark">
+                    YOUR SELECTION
+                </p>
+
+                <h2>
+                    Shopping bag
+                    <span id="drawerCount">(0)</span>
+                </h2>
+
+            </div>
+
+            <button id="closeBag">×</button>
+
+        </div>
+
+        <div class="bag-items" id="bagItems"></div>
+
+        <div class="bag-footer">
+
+            <div class="bag-total">
+
+                <span>Subtotal</span>
+
+                <strong id="bagTotal">₹0</strong>
+
+            </div>
+
+            <p>
+                Delivery and taxes calculated at checkout.
+            </p>
+
+            <button id="checkoutBtn" class="checkout-btn">
+                Continue to checkout →
+            </button>
+
+            <button id="continueShopping" class="continue-btn">
+                Continue shopping
+            </button>
+
+        </div>
+
+    </aside>
+
+    <div class="toast" id="toast"></div>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="/static/js/script.js"></script>
+
+</body>
+</html>
